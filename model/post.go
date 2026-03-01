@@ -1,6 +1,6 @@
-package main
+package model
 
-//Post ポスト
+// Post represents a single esa.io post.
 type Post struct {
 	Number         int      `json:"number"`
 	Name           string   `json:"name"`
@@ -14,7 +14,7 @@ type Post struct {
 	RevisionNumber int      `json:"revision_number"`
 }
 
-//Posts Posts
+// Posts represents the paginated API response containing multiple posts.
 type Posts struct {
 	Posts      []Post `json:"posts"`
 	TotalCount int    `json:"total_count"`
